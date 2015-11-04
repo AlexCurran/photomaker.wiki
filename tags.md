@@ -1,6 +1,6 @@
 ====== Tags ======
 
-Tags are placeholders that can be used in expressions to make your watch face dynamic. They can be used in [[Lua]] scripts or simply be printed.
+Tags are placeholders that can be usedssss in expressions to make your watch face dynamic. They can be used in [[Lua]] scripts or simply be printed.
 
 All properties that accept tags will open a tag picker dialog when clicking the little triangle next to the property value. The selected tag will be inserted at the cursor position.
 ===== Date Tags =====
